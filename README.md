@@ -5,7 +5,7 @@ Zero-dependency MIT CLI for automated **WCAG 2.2 Level AA & EU European Accessib
 > **How It Works & Privacy Notice:** This CLI sends the target public URL you pass as an argument to the hosted EAAPulse API (`https://eaapulse.com`) for live scanning. Do not pass private or internal URLs that should not be fetched by a public scanner.
 > **Compliance & Pricing Notice:** Automated technical pre-audit and CI regression monitor only — **NOT legal certification**, NOT legal advice, and NOT a JavaScript overlay widget. The public scanner and CLI checks are free with no account required; the downloadable pre-audit evidence pack and weekly continuous monitoring are optional paid services.
 
-## Quick Start
+## Quick Start 
 ```bash
 npx -y eaapulse-cli https://example.com --strict --max-critical 0
 ```
